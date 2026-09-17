@@ -154,10 +154,10 @@ packages:
     dependency: "direct main"
     description:
       name: ditto_live
-      sha256: a34665863285c69833c0ceca15e41d4dc369e6f8a5c6121e3aed1341930eafc5
+      sha256: 725a6ee5b3b0f3679c792ca54a06d3bb0db2e452944049275e902cd2a2acac49
       url: "https://pub.dev"
     source: hosted
-    version: "4.8.0-publicpreview.1"
+    version: "4.14.6"
   equatable:
     dependency: transitive
     description:

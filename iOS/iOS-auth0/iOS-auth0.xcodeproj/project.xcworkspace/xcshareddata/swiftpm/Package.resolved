@@ -14,8 +14,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/getditto/DittoSwiftPackage",
       "state" : {
-        "revision" : "ee0d49b588065ac6a4149c1df95b9d6bc5cc975a",
-        "version" : "4.0.1"
+        "revision" : "dd21cd12b9074fed24d01ed576c745108bcc1531",
+        "version" : "4.14.6"
       }
     },
     {
