@@ -38,7 +38,7 @@ class DittoManager {
 
     await _setupAuthHandler();
 
-    final identity = await OnlineWithAuthenticationIdentity.create(
+    final identity = OnlineWithAuthenticationIdentity(
       appID: appID,
       authenticationHandler: _authHandler,
     );
@@ -48,9 +48,9 @@ class DittoManager {
     if (!dittoDirectory.existsSync()) {
       dittoDirectory.createSync(recursive: true);
     }
-    ditto =
-        await Ditto.open(identity: identity, persistenceDirectory: directory);
-    await ditto.startSync();
+    ditto = await Ditto.open(
+        identity: identity, persistenceDirectory: directory.path);
+    ditto.startSync();
   }
 
   _setupAuthHandler() {
