@@ -7,3 +7,6 @@ libditto.dylib
 .vscode
 .env
 *.jsonl.gz
+# Downloaded Ditto SDK
+Ditto.tar.gz
+DEPENDENCY_LICENSES.zip
